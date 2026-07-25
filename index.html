@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRINETRA — The Third Eye of Protection | Wearable Safety Ecosystem</title>
+  <meta name="description" content="TRINETRA is an intelligent wearable safety ecosystem providing instant protection, live GPS tracking, and active emergency response. Jointly supported by Scientia Syndicate and Innoventrex Ventures.">
+  <link rel="stylesheet" href="styles.css?v=7.0">
+</head>
+<body>
+
+  <!-- Background Particles Container -->
+  <div id="particle-container" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; opacity: 0.6;"></div>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="logo-container">
+        <img src="assets/logo_clean.png" alt="TRINETRA Logo" class="logo-icon" style="height: 38px; width: auto; object-fit: contain;">
+        <span style="font-family: var(--font-heading); font-weight: 800; font-size: 1.4rem; letter-spacing: 0.1em; color: var(--color-text); margin-left: 0.5rem;">TRINETRA</span>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#reinvention">Why Safety</a></li>
+          <li><a href="#problem">Challenges</a></li>
+          <li><a href="#vision">Vision</a></li>
+          <li><a href="#showcase">Technology</a></li>
+          <li><a href="#roadmap">Roadmap</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#mentors">Mentors</a></li>
+          <li><a href="#contact" class="btn btn-secondary" style="padding: 0.6rem 1.2rem; margin: 0;">Get in Touch</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- SECTION 1 — HERO -->
+  <section id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span style="display: inline-block; padding: 0.4rem 1rem; border-radius: 50px; background: var(--color-primary-light); color: var(--color-primary); font-size: 0.8rem; font-weight: 700; margin-bottom: 1.5rem; letter-spacing: 0.02em;">
+          🚀 Currently in Prototype Development
+        </span>
+        <div class="hero-subtitle">SEE. SECURE. SAVE.</div>
+        <h1 class="hero-title">The Third Eye of <span class="gradient-text">Protection</span></h1>
+        <div class="hero-description">
+          <p>An Intelligent Wearable Safety Ecosystem. Engineered to act as a silent guardian, providing awareness, protection, and instant response when every second decides everything.</p>
+        </div>
+        <div class="hero-quote">
+          "Because Every Second Decides Everything."
+        </div>
+        <div class="btn-group">
+          <a href="#showcase" class="btn btn-primary">Explore TRINETRA <i data-lucide="arrow-right"></i></a>
+          <a href="#vision" class="btn btn-secondary">Learn More</a>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll to Explore</span>
+      <div class="scroll-indicator-dot"></div>
+    </div>
+  </section>
+
+  <!-- SECTION 2 — THE REALITY WE FACE -->
+  <section id="reinvention">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">The Reality We Face</span>
+        <h2 class="section-title">Why Safety Needs Reinvention</h2>
+        <p>Despite rapid technological advancement, emergencies continue to claim lives because help often arrives too late. Emergencies don't wait. Neither should technology.</p>
+      </div>
+      
+      <div class="reinvention-grid">
+        <div class="reinvention-card glass-panel">
+          <div class="icon-wrapper"><i data-lucide="user-x"></i></div>
+          <h3>Women Travelling Alone</h3>
+          <p>Discreet activation guarantees safety support even during night journeys or isolated routes.</p>
+        </div>
+        <div class="reinvention-card glass-panel">
+          <div class="icon-wrapper"><i data-lucide="graduation-cap"></i></div>
+          <h3>School & College Students</h3>
+          <p>Constant, unobtrusive guardianship on campus and during commutes, giving parents peace of mind.</p>
+        </div>
+        <div class="reinvention-card glass-panel">
+          <div class="icon-wrapper"><i data-lucide="heart-pulse"></i></div>
+          <h3>Senior Citizens</h3>
+          <p>Instant alerts for medical emergencies, slips, or falls, bypassing complex smartphone steps.</p>
+        </div>
+        <div class="reinvention-card glass-panel">
+          <div class="icon-wrapper"><i data-lucide="baby"></i></div>
+          <h3>Children</h3>
+          <p>Lightweight and accessible protector, allowing kids to send distress alerts instantly.</p>
+        </div>
+        <div class="reinvention-card glass-panel">
+          <div class="icon-wrapper"><i data-lucide="compass"></i></div>
+          <h3>Solo Travellers</h3>
+          <p>A reliable remote connection that sends precise GPS coords to emergency networks without cellular delays.</p>
+        </div>
+      </div>
+
+      <!-- Timeline flow -->
+      <div class="emergency-timeline-container">
+        <h3 class="emergency-timeline-title">Traditional Safety Friction Timeline</h3>
+        <div class="emergency-timeline" id="reinventionTimeline">
+          <div class="timeline-step active" data-step="1">
+            <div class="step-number">1</div>
+            <span class="step-label">Emergency</span>
+          </div>
+          <div class="timeline-step" data-step="2">
+            <div class="step-number">2</div>
+            <span class="step-label">Unlock Phone</span>
+          </div>
+          <div class="timeline-step" data-step="3">
+            <div class="step-number">3</div>
+            <span class="step-label">Open App</span>
+          </div>
+          <div class="timeline-step" data-step="4">
+            <div class="step-number">4</div>
+            <span class="step-label">Find Contact</span>
+          </div>
+          <div class="timeline-step" data-step="5">
+            <div class="step-number">5</div>
+            <span class="step-label">Call</span>
+          </div>
+          <div class="timeline-step danger" data-step="6">
+            <div class="step-number"><i data-lucide="clock"></i></div>
+            <span class="step-label">Help Arrives Too Late</span>
+          </div>
+        </div>
+        <div class="emergency-timeline-conclusion">
+          Every Second Matters.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3 — PROBLEM STATEMENT -->
+  <section id="problem">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Systemic Vulnerability</span>
+        <h2 class="section-title">Why Today's Safety Systems Fail</h2>
+        <p>Traditional response mechanisms depend completely on the victim's ability to act under extreme distress.</p>
+      </div>
+
+      <div class="problem-grid">
+        <div class="problem-card glass-panel">
+          <div class="icon-wrapper"><i data-lucide="smartphone-nfc"></i></div>
+          <h3>Phone Unlock Delay</h3>
+          <p>During an active threat, finding, unlocking, and navigating a phone wastes up to 30 critical seconds.</p>
+        </div>
+        <div class="problem-card glass-panel">
+          <div class="icon-wrapper"><i data-lucide="layers"></i></div>
+          <h3>Multiple Actions Required</h3>
+          <p>Most emergency applications demand multiple taps, coordinates selection, and active app state to execute.</p>
+        </div>
+        <div class="problem-card glass-panel">
+          <div class="icon-wrapper"><i data-lucide="brain-circuit"></i></div>
+          <h3>Panic Affects Decisions</h3>
+          <p>High-adrenaline scenarios trigger cognitive freezes, making it difficult to dial numbers or remember codes.</p>
+        </div>
+        <div class="problem-card glass-panel">
+          <div class="icon-wrapper"><i data-lucide="hourglass"></i></div>
+          <h3>Delayed Rescue</h3>
+          <p>Without automated sharing and active alarms, assistance dispatching is delayed, reducing rescue success.</p>
+        </div>
+        <div class="problem-card glass-panel">
+          <div class="icon-wrapper"><i data-lucide="shield-alert"></i></div>
+          <h3>Reactive Safety Systems</h3>
+          <p>Existing safety systems only log details after the incident has already escalated, failing to prevent danger.</p>
+        </div>
+      </div>
+
+      <!-- Animated Comparison Side-by-Side -->
+      <div class="comparison-wrapper">
+        <div class="comparison-grid">
+          <div class="comparison-box traditional">
+            <h3>Conventional Safety</h3>
+            <ul class="comparison-list">
+              <li class="comparison-item fail"><i data-lucide="x-circle"></i> Phone dependent</li>
+              <li class="comparison-item fail"><i data-lucide="x-circle"></i> Multiple step activation</li>
+              <li class="comparison-item fail"><i data-lucide="x-circle"></i> Slow response window</li>
+              <li class="comparison-item fail"><i data-lucide="x-circle"></i> Passive logging technology</li>
+              <li class="comparison-item fail"><i data-lucide="x-circle"></i> Limited functionality</li>
+            </ul>
+          </div>
+          <div class="comparison-box trinetra">
+            <h3><span class="gradient-text">TRINETRA</span></h3>
+            <ul class="comparison-list">
+              <li class="comparison-item success"><i data-lucide="check-circle-2"></i> Standalone Wearable</li>
+              <li class="comparison-item success"><i data-lucide="check-circle-2"></i> One-step instant activation</li>
+              <li class="comparison-item success"><i data-lucide="check-circle-2"></i> Zero-latency response</li>
+              <li class="comparison-item success"><i data-lucide="check-circle-2"></i> Active protection</li>
+              <li class="comparison-item success"><i data-lucide="check-circle-2"></i> Integrated safety ecosystem</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4 — OUR VISION -->
+  <section id="vision">
+    <div class="container vision-grid">
+      <div class="vision-content">
+        <span class="section-label">A New Paradigm</span>
+        <h2 class="section-title" style="margin-bottom: 2rem;">Building a Future Where Safety Responds First</h2>
+        <p style="margin-bottom: 2rem; font-size: 1.15rem;">We believe safety must be transformed from a manual app interaction into a silent guardian that acts before danger escalates.</p>
+        
+        <div class="vision-checkmarks">
+          <div class="checkmark-card glass-panel">
+            <i data-lucide="check-circle"></i>
+            <span>Instant</span>
+          </div>
+          <div class="checkmark-card glass-panel">
+            <i data-lucide="check-circle"></i>
+            <span>Accessible</span>
+          </div>
+          <div class="checkmark-card glass-panel">
+            <i data-lucide="check-circle"></i>
+            <span>Affordable</span>
+          </div>
+          <div class="checkmark-card glass-panel">
+            <i data-lucide="check-circle"></i>
+            <span>Reliable</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="vision-illustration">
+        <div class="vision-blob"></div>
+        <div class="vision-quote-box glass-panel">
+          <h3>"Safety should respond before danger takes control."</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5 — MEET TRINETRA -->
+  <section id="showcase">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Form & Functionality</span>
+        <h2 class="section-title">Meet TRINETRA</h2>
+        <p>Inspired by the symbolism of the Third Eye, TRINETRA represents Awareness, Protection, and Instant Response.</p>
+      </div>
+
+      <div class="showcase-container">
+        <div class="showcase-details">
+          <h3 style="font-size: 2.2rem; margin-bottom: 1.5rem;">Rather than waiting for help, <span class="gradient-text">TRINETRA</span> becomes the first responder.</h3>
+          <p style="margin-bottom: 2rem;">Designed to blend seamlessly with your lifestyle as a pendant, watch, or clip-on, it actively monitors, localizes, and reports emergencies immediately.</p>
+          <div class="btn-group">
+            <a href="#engineering" class="btn btn-primary">See Engineering</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6 — ENGINEERING DESIGN -->
+  <section id="engineering">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Industrial Architecture</span>
+        <h2 class="section-title">Engineering Design</h2>
+        <p>Explore the exploded engineering view highlighting the modular components packed inside the lightweight casing.</p>
+      </div>
+
+      <div class="exploded-wrapper">
+        <div class="exploded-view-container" id="explodedViewContainer">
+          <!-- Layer 1: Glass Core Outer lens -->
+          <div class="exploded-layer layer-glass" data-offset="180">
+            <svg viewBox="0 0 200 200" width="100%">
+              <circle cx="100" cy="100" r="60" fill="rgba(167, 139, 250, 0.25)" stroke="#a78bfa" stroke-width="2" />
+              <circle cx="90" cy="90" r="10" fill="#fff" opacity="0.7"/>
+              <text x="100" y="165" fill="#7e3af2" font-weight="700" font-size="11" text-anchor="middle">Glass Cover</text>
+            </svg>
+          </div>
+
+          <!-- Layer 2: LED Ring -->
+          <div class="exploded-layer layer-led" data-offset="120">
+            <svg viewBox="0 0 200 200" width="100%">
+              <circle cx="100" cy="100" r="70" fill="none" stroke="#7e3af2" stroke-width="5" stroke-dasharray="12 6" />
+              <text x="100" y="170" fill="#7e3af2" font-weight="700" font-size="11" text-anchor="middle">LED Module</text>
+            </svg>
+          </div>
+
+          <!-- Layer 3: Speaker Grille -->
+          <div class="exploded-layer layer-speaker" data-offset="60">
+            <svg viewBox="0 0 200 200" width="100%">
+              <circle cx="100" cy="100" r="80" fill="rgba(11, 10, 18, 0.9)" stroke="#4c1d95" stroke-width="2" />
+              <text x="100" y="175" fill="#7e3af2" font-weight="700" font-size="11" text-anchor="middle">Speaker & SOS Button</text>
+            </svg>
+          </div>
+
+          <!-- Layer 4: Logic Board & GPS -->
+          <div class="exploded-layer layer-logic" data-offset="0">
+            <svg viewBox="0 0 200 200" width="100%">
+              <circle cx="100" cy="100" r="85" fill="rgba(126, 58, 242, 0.1)" stroke="#7e3af2" stroke-width="2" stroke-dasharray="5 5" />
+              <rect x="75" y="75" width="50" height="50" rx="8" fill="#7e3af2" opacity="0.9" />
+              <text x="115" y="105" fill="#fff" font-size="9" font-weight="bold">GPS</text>
+              <text x="100" y="180" fill="#7e3af2" font-weight="700" font-size="11" text-anchor="middle">Logic Board & GPS</text>
+            </svg>
+          </div>
+
+          <!-- Layer 5: Battery -->
+          <div class="exploded-layer layer-battery" data-offset="-60">
+            <svg viewBox="0 0 200 200" width="100%">
+              <circle cx="100" cy="100" r="80" fill="#ebe8f5" stroke="#bda8ed" stroke-width="3" />
+              <text x="100" y="175" fill="#7e3af2" font-weight="700" font-size="11" text-anchor="middle">Battery</text>
+            </svg>
+          </div>
+
+          <!-- Layer 6: Future Pepper Spray -->
+          <div class="exploded-layer layer-spray" data-offset="-120">
+            <svg viewBox="0 0 200 200" width="100%">
+              <path d="M 60,100 L 140,100 M 100,60 L 100,140" stroke="#ef4444" stroke-width="2" stroke-dasharray="4 4" />
+              <text x="100" y="165" fill="#ef4444" font-weight="700" font-size="10" text-anchor="middle">Pepper Spray Compartment</text>
+              <text x="100" y="180" fill="#ef4444" font-weight="700" font-size="9" text-anchor="middle">(Future Prototype Concept)</text>
+            </svg>
+          </div>
+
+          <!-- Layer 7: Future Blade -->
+          <div class="exploded-layer layer-blade" data-offset="-180">
+            <svg viewBox="0 0 200 200" width="100%">
+              <rect x="92" y="50" width="16" height="80" rx="4" fill="none" stroke="#ef4444" stroke-width="2" stroke-dasharray="4 4" />
+              <text x="100" y="165" fill="#ef4444" font-weight="700" font-size="10" text-anchor="middle">Blade Compartment</text>
+              <text x="100" y="180" fill="#ef4444" font-weight="700" font-size="9" text-anchor="middle">(Future Prototype Concept)</text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="exploded-details" id="explodedDetailsList">
+          <div class="engineering-feature active" data-layer="glass">
+            <h4>Glass Cover Core Shell</h4>
+            <p>High-grade crystal sapphire lens provides structural durability and handles high pressure.</p>
+          </div>
+          <div class="engineering-feature" data-layer="led">
+            <h4>LED Module</h4>
+            <p>Array of intense micro LEDs delivering visible directional beacons to rescuers.</p>
+          </div>
+          <div class="engineering-feature" data-layer="speaker">
+            <h4>SOS Button & Siren Speaker</h4>
+            <p>Industrial buzzer output combined with a physical mechanical feedback button mechanism.</p>
+          </div>
+          <div class="engineering-feature" data-layer="logic">
+            <h4>Logic Board & GPS Module</h4>
+            <p>Miniaturized dual-core processing board paired with high-sensitivity GPS modules.</p>
+          </div>
+          <div class="engineering-feature" data-layer="battery">
+            <h4>Chassis & Battery</h4>
+            <p>Solid-state battery storing emergency charges to survive high-impact conditions.</p>
+          </div>
+          <div class="engineering-feature" data-layer="spray">
+            <h4>Pepper Spray Compartment <span class="prototype-tag">Future Prototype Concept</span></h4>
+            <p>Miniaturized deployable capsule concept for physical defense during extreme situations.</p>
+          </div>
+          <div class="engineering-feature" data-layer="blade">
+            <h4>Blade Compartment <span class="prototype-tag">Future Prototype Concept</span></h4>
+            <p>Retractable micro defense element design, currently a future prototype study concept.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 7 — HOW TRINETRA WORKS -->
+  <section id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Protocol Sequence</span>
+        <h2 class="section-title">How TRINETRA Works</h2>
+        <p>A sequence of instant safety processes starts immediately when the core switch is pressed.</p>
+      </div>
+
+      <div class="how-timeline" id="howWorksTimeline">
+        <div class="how-step">
+          <div class="how-step-badge">1</div>
+          <div class="how-step-content">
+            <h3 class="how-step-title"><i data-lucide="zap"></i> Emergency Trigger</h3>
+            <p class="how-step-desc">Automatic trigger registers physical compression state or ambient pattern shift.</p>
+          </div>
+        </div>
+
+        <div class="how-step">
+          <div class="how-step-badge">2</div>
+          <div class="how-step-content">
+            <h3 class="how-step-title"><i data-lucide="map-pin"></i> Live GPS Sharing</h3>
+            <p class="how-step-desc">Secure live location streams push immediately to selected guardians.</p>
+          </div>
+        </div>
+
+        <div class="how-step">
+          <div class="how-step-badge">3</div>
+          <div class="how-step-content">
+            <h3 class="how-step-title"><i data-lucide="bell-ring"></i> Emergency Notifications</h3>
+            <p class="how-step-desc">Priority SMS and call routing systems alert your network of active danger.</p>
+          </div>
+        </div>
+
+        <div class="how-step">
+          <div class="how-step-badge">4</div>
+          <div class="how-step-content">
+            <h3 class="how-step-title"><i data-lucide="volume-2"></i> High-Decibel Alarm</h3>
+            <p class="how-step-desc">A powerful sound alarm goes off to disorient attackers and alert nearby citizens.</p>
+          </div>
+        </div>
+
+        <div class="how-step">
+          <div class="how-step-badge">5</div>
+          <div class="how-step-content">
+            <h3 class="how-step-title"><i data-lucide="shield-alert"></i> Emergency LEDs</h3>
+            <p class="how-step-desc">High-power LEDs flash to ensure visibility for responders in dark areas.</p>
+          </div>
+        </div>
+
+        <div class="how-step">
+          <div class="how-step-badge">6</div>
+          <div class="how-step-content">
+            <h3 class="how-step-title"><i data-lucide="shield-check"></i> Rapid Assistance</h3>
+            <p class="how-step-desc">Real-time emergency coordinates enable rescue teams to arrive quickly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 8 — KEY FEATURES & FUTURE VISION -->
+  <section id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Ecosystem Core</span>
+        <h2 class="section-title">Key Features</h2>
+        <p>Every element is optimized for durability, performance, and instant use.</p>
+      </div>
+
+      <div class="features-grid" style="margin-bottom: 6rem;">
+        <div class="feature-premium-card glass-panel">
+          <div class="icon-container"><i data-lucide="zap"></i></div>
+          <div>
+            <h3>Instant SOS</h3>
+            <p>Deploy emergency response packages with a single, quick press of the central button.</p>
+          </div>
+        </div>
+        <div class="feature-premium-card glass-panel">
+          <div class="icon-container"><i data-lucide="map-pinned"></i></div>
+          <div>
+            <h3>Live GPS</h3>
+            <p>Continuously broadcast high-precision location signals to trusted contacts.</p>
+          </div>
+        </div>
+        <div class="feature-premium-card glass-panel">
+          <div class="icon-container"><i data-lucide="shield-alert"></i></div>
+          <div>
+            <h3>Emergency Notifications</h3>
+            <p>Sends instant emergency notifications to family and guardians to bypass delay filters.</p>
+          </div>
+        </div>
+        <div class="feature-premium-card glass-panel">
+          <div class="icon-container"><i data-lucide="bell-ring"></i></div>
+          <div>
+            <h3>Smart Alert System</h3>
+            <p>Active notification system designed to prevent alarm loss during extreme stress.</p>
+          </div>
+        </div>
+        <div class="feature-premium-card glass-panel">
+          <div class="icon-container"><i data-lucide="sparkles"></i></div>
+          <div>
+            <h3>High Visibility LEDs</h3>
+            <p>Strobe-lit visible indicators help locate you in low-visibility or crowded settings.</p>
+          </div>
+        </div>
+        <div class="feature-premium-card glass-panel">
+          <div class="icon-container"><i data-lucide="megaphone"></i></div>
+          <div>
+            <h3>High-Decibel Alarm</h3>
+            <p>Custom-tuned acoustic siren draws attention to the scene and deters attackers.</p>
+          </div>
+        </div>
+        <div class="feature-premium-card glass-panel">
+          <div class="icon-container"><i data-lucide="feather"></i></div>
+          <div>
+            <h3>Lightweight Design</h3>
+            <p>Designed for everyday comfort. Wear it as a pendant, wristband, or clip-on badge.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FUTURE VISION SUBSECTION -->
+      <div class="section-header">
+        <span class="section-label">Future Vision</span>
+        <h2 class="section-title">Beyond Today's Technology</h2>
+        <p>Strategic R&D paths being explored for next-generation intelligence integration.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-premium-card glass-panel prototype-card">
+          <div class="icon-container"><i data-lucide="brain-circuit"></i></div>
+          <div>
+            <h3>AI Threat Detection</h3>
+            <p>Advanced machine learning models identify risk signals and activate automatic alerts.</p>
+          </div>
+        </div>
+        <div class="feature-premium-card glass-panel prototype-card">
+          <div class="icon-container"><i data-lucide="activity"></i></div>
+          <div>
+            <h3>Behaviour Analysis</h3>
+            <p>Detects falls, impacts, and erratic movement shifts to trigger SOS checks.</p>
+          </div>
+        </div>
+        <div class="feature-premium-card glass-panel prototype-card">
+          <div class="icon-container"><i data-lucide="alert-triangle"></i></div>
+          <div>
+            <h3>Predictive Emergency Recognition</h3>
+            <p>Safety technology that identifies danger before the user even asks for help.</p>
+          </div>
+        </div>
+        <div class="feature-premium-card glass-panel prototype-card">
+          <div class="icon-container"><i data-lucide="cloud"></i></div>
+          <div>
+            <h3>Cloud Connectivity</h3>
+            <p>Direct satellite and cloud mesh integrations to ensure signal coverage anywhere.</p>
+          </div>
+        </div>
+        <div class="feature-premium-card glass-panel prototype-card">
+          <div class="icon-container"><i data-lucide="smartphone"></i></div>
+          <div>
+            <h3>Intelligent Mobile Integration</h3>
+            <p>Secure companion app linking to nearby local community watch networks.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 9 — FUTURE ROADMAP -->
+  <section id="roadmap">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label" style="color: #a78bfa;">AI Threat Detection & Beyond</span>
+        <h2 class="section-title">Future Roadmap</h2>
+        <p>A scalable, modular path designed to transition protective gear from reactive logging to intelligent anticipation.</p>
+      </div>
+
+      <div class="roadmap-container">
+        <div class="roadmap-timeline">
+          
+          <div class="roadmap-timeline-item">
+            <div class="roadmap-timeline-badge"></div>
+            <div class="roadmap-step">
+              <div class="roadmap-step-header">
+                <h4>Prototype</h4>
+                <span class="roadmap-tag">Completed</span>
+              </div>
+              <p>Basic hardware trigger mechanisms, physical casings, and initial logic circuits validation.</p>
+            </div>
+          </div>
+
+          <div class="roadmap-timeline-item">
+            <div class="roadmap-timeline-badge"></div>
+            <div class="roadmap-step">
+              <div class="roadmap-step-header">
+                <h4>Testing</h4>
+                <span class="roadmap-tag">In Progress</span>
+              </div>
+              <p>Environmental resistance testing, battery life optimization, and wireless connection stability checks.</p>
+            </div>
+          </div>
+
+          <div class="roadmap-timeline-item">
+            <div class="roadmap-timeline-badge"></div>
+            <div class="roadmap-step">
+              <div class="roadmap-step-header">
+                <h4>AI Integration</h4>
+                <span class="roadmap-tag">R&D Stage</span>
+              </div>
+              <p>Integration of low-power microcontrollers running basic edge ML for localized threat signal evaluations.</p>
+            </div>
+          </div>
+
+          <div class="roadmap-timeline-item">
+            <div class="roadmap-timeline-badge"></div>
+            <div class="roadmap-step">
+              <div class="roadmap-step-header">
+                <h4>Behaviour Recognition</h4>
+                <span class="roadmap-tag">Planning Phase</span>
+              </div>
+              <p>IMU sensors calibration and motion patterns recognition to detect slips, falls, and struggles.</p>
+            </div>
+          </div>
+
+          <div class="roadmap-timeline-item">
+            <div class="roadmap-timeline-badge"></div>
+            <div class="roadmap-step">
+              <div class="roadmap-step-header">
+                <h4>Predictive Safety</h4>
+                <span class="roadmap-tag">Conceptual</span>
+              </div>
+              <p>Analyzing ambient environmental telemetry data to warn users of risk factors in real-time.</p>
+            </div>
+          </div>
+
+          <div class="roadmap-timeline-item">
+            <div class="roadmap-timeline-badge"></div>
+            <div class="roadmap-step">
+              <div class="roadmap-step-header">
+                <h4>Future Expansion</h4>
+                <span class="roadmap-tag">Long-term Vision</span>
+              </div>
+              <p>Creating modular attachments for customized safety shields and emergency deployment concepts.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 10 — WHY TRINETRA -->
+  <section id="why-trinetra">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Competitive Edge</span>
+        <h2 class="section-title">Why TRINETRA</h2>
+        <p>Comparing outdated reactive platforms to the proactive ecosystem built by TRINETRA.</p>
+      </div>
+
+      <div class="table-wrapper">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Feature Comparison</th>
+              <th>Conventional Safety</th>
+              <th>TRINETRA</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Hardware Dependability</td>
+              <td>Phone Dependent</td>
+              <td>Standalone Wearable</td>
+            </tr>
+            <tr>
+              <td>Activation Speed</td>
+              <td>Multiple Steps</td>
+              <td>One-Step Response</td>
+            </tr>
+            <tr>
+              <td>Response Window</td>
+              <td>Slow</td>
+              <td>Instant</td>
+            </tr>
+            <tr>
+              <td>Technological Approach</td>
+              <td>Passive</td>
+              <td>Active</td>
+            </tr>
+            <tr>
+              <td>Ecosystem Scope</td>
+              <td>Limited</td>
+              <td>Integrated Safety Ecosystem</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 11 — OUR TEAM -->
+  <section id="team" style="background-color: var(--color-bg-secondary); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Innovators</span>
+        <h2 class="section-title">Our Team</h2>
+        <p>The young engineering minds and developers who built TRINETRA.</p>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-card glass-panel">
+          <div class="team-avatar">SG</div>
+          <h3>Sridipta Ghosh</h3>
+          <span class="team-role">Project Lead</span>
+        </div>
+        <div class="team-card glass-panel">
+          <div class="team-avatar">AC</div>
+          <h3>Aditya Chatterjee</h3>
+          <span class="team-role">Hardware Architect</span>
+        </div>
+        <div class="team-card glass-panel">
+          <div class="team-avatar">AC</div>
+          <h3>Aaron Chowdhury</h3>
+          <span class="team-role">Software Developer</span>
+        </div>
+        <div class="team-card glass-panel">
+          <div class="team-avatar">SM</div>
+          <h3>Saptarshi Mondal</h3>
+          <span class="team-role">UI & Industrial Designer</span>
+        </div>
+        <div class="team-card glass-panel">
+          <div class="team-avatar">AM</div>
+          <h3>Ankan Mayur (Emris)</h3>
+          <span class="team-role">R&D Specialist</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 12 — MENTORS & SUPPORT -->
+  <section id="mentors">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Guardians & Supporters</span>
+        <h2 class="section-title">Mentors & Support</h2>
+        <p>We are grateful for the guidance and institutional support that has helped drive this project forward.</p>
+      </div>
+
+      <div class="support-container">
+        <div>
+          <h3 class="support-section-title">Project Mentors</h3>
+          <div class="support-subgrid">
+            <div class="mentor-card">
+              <h3>Neil Adhikari</h3>
+              <span class="mentor-subtitle">Mentor</span>
+              <p>IIT Jammu</p>
+            </div>
+            <div class="mentor-card">
+              <h3>Mr. Sandip Gayan</h3>
+              <span class="mentor-subtitle">School Mentor</span>
+              <p>Saini International School Teacher</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="support-section-title">Special Thanks</h3>
+          <div class="support-subgrid" style="grid-template-columns: 1fr; max-width: 480px; margin: 0 auto;">
+            <div class="mentor-card">
+              <h3>Ankur Chakroborty</h3>
+              <span class="mentor-subtitle">Assistance Support</span>
+              <p>Class 12 support, Saini International School</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="support-section-title">Supported By</h3>
+          <div class="supporter-grid">
+            <div class="supporter-card">Saini International School</div>
+            <div class="supporter-card">Scientia Syndicate</div>
+            <div class="supporter-card">STEMpedia</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 13 — CONTACT -->
+  <section id="contact" style="background-color: var(--color-bg-secondary); border-top: 1px solid var(--color-border);">
+    <div class="container contact-section-container">
+      <span class="section-label">Join Our Journey</span>
+      <h2 class="cta-title" style="font-size: 3rem; margin-bottom: 1.5rem;">Join Our Journey Towards Smarter Safety</h2>
+      <p style="max-width: 600px; margin: 0 auto 2rem auto; font-size: 1.1rem; line-height: 1.6;">
+        TRINETRA is currently under development as a next-generation wearable safety ecosystem. We welcome mentors, collaborators, institutions, and investors to connect with us.
+      </p>
+      
+      <div>
+        <a href="mailto:innoventrex@gmail.com" class="contact-email">innoventrex@gmail.com</a>
+      </div>
+
+      <div class="btn-group" style="justify-content: center; margin-top: 2rem;">
+        <a href="mailto:innoventrex@gmail.com" class="btn btn-primary">Contact Us</a>
+        <a href="mailto:innoventrex@gmail.com" class="btn btn-secondary">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="assets/logo_clean.png" alt="TRINETRA Logo" style="height: 40px; width: auto; object-fit: contain;">
+        </div>
+        <p style="font-size: 0.95rem; margin-top: 0.5rem; color: #a09eb0;">SEE. SECURE. SAVE.</p>
+        <p style="font-size: 0.85rem; color: #737185;">"Because Every Second Decides Everything."</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#reinvention">Home</a></li>
+          <li><a href="#vision">Vision</a></li>
+          <li><a href="#showcase">Technology</a></li>
+          <li><a href="#roadmap">Roadmap</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#mentors">Mentors</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact & Collaborations</h4>
+        <p style="font-size: 0.9rem; margin-bottom: 0.5rem;"><a href="mailto:innoventrex@gmail.com">innoventrex@gmail.com</a></p>
+        <p style="font-size: 0.85rem; color: #737185; line-height: 1.4; margin-top: 1rem;">
+          Supported Jointly by:<br>
+          <strong>Scientia Syndicate</strong> & <strong>Innoventrex Ventures</strong>
+        </p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <div>© 2026 Innoventrex Ventures.Co / Scientia Syndicate. All Rights Reserved.</div>
+      <div style="display: flex; gap: 1rem;">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Animation Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="app.js?v=2.2"></script>
+</body>
+</html>
